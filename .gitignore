@@ -1,0 +1,98 @@
+# -------------------------------
+# Python
+# -------------------------------
+__pycache__/
+*.pyo
+*.pyd
+*.egg-info/
+.eggs/
+*.egg
+*.manifest
+*.spec
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+.env
+# Jupyter notebooks checkpoints
+.ipynb_checkpoints/
+
+# -------------------------------
+# IDE & OS
+# -------------------------------
+# VSCode
+.vscode/
+.settings/
+
+# PyCharm / IntelliJ
+.idea/
+
+# MacOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# -------------------------------
+# Logs & Temp files
+# -------------------------------
+*.log
+*.out
+*.tmp
+*.swp
+
+# -------------------------------
+# Docker
+# -------------------------------
+# Ignore local build artifacts
+**/docker-compose.override.yml
+**/Dockerfile.local
+**/build/
+**/dist/
+**/.docker/
+
+# -------------------------------
+# Apache Flink / Kafka
+# -------------------------------
+# Flink checkpoints & savepoints
+checkpoints/
+savepoints/
+flink-job-artifacts/
+
+# Kafka local data
+kafka-logs/
+kafka-data
+zookeeper-data/
+
+zk-log/
+zk-data/
+zk-data\version-2
+zk-log\version-2
+
+# -------------------------------
+# Redshift / BI
+# -------------------------------
+# Don’t track ODBC/JDBC drivers
+
+*.odbc.ini
+*.conf
+
+# Power BI
+*.pbix
+*.pbit
+
+# -------------------------------
+# Other
+# -------------------------------
+*.tar
+*.zip
+*.gz
+*.tgz
+*.bak
+*.tmp
